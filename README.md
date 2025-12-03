@@ -1,2 +1,2 @@
-# programs
+Jira Jump - Chrome Browser Extension
 
